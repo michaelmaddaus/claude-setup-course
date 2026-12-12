@@ -17,6 +17,7 @@ Wait until they have one in mind.
 Say, one line at a time, waiting after the last:
 "Go to github.com in your web browser. Click **Sign up**."
 "Type your email, a new password, and your username. Use a password you don't use anywhere else. Type it only into GitHub's page, never here."
+"GitHub may also offer **Continue with Google** or **Continue with Apple**. Those work too. If you pick one, you sign in through Google or Apple from then on instead of a GitHub password. Either route is fine for this course."
 "GitHub may show a short puzzle to check you're a person, then email you a code. Type the code into GitHub's page."
 "If it asks questions about how you'll use GitHub, you can skip them. If it offers plans, choose **Free**."
 Ask: "Tell me when you see your GitHub home page, or paste a screenshot if something looks odd."
@@ -28,8 +29,8 @@ Write their username into my-progress.md under a line "GitHub username:". It isn
 ## Step 5 — Two-step sign-in
 Say:
 "One more thing protects everything you'll put here: two-step sign-in. After your password, GitHub also asks for a code from your phone, so a stolen password alone can't get in."
-"Click your picture at the top right, then **Settings**. In the list on the left, click **Password and authentication**. Find **Two-factor authentication** and click the button to turn it on. Follow GitHub's steps."
-"GitHub will show you **recovery codes**. These get you back in if you lose your phone. Download them, or print them, and keep them somewhere safe and offline. Don't paste them here."
+"Click your picture at the top right, then **Settings**. In the list on the left, under **Access**, click **Password and authentication**. Find the **Two-factor authentication** section and click **Enable two-factor authentication**. Follow GitHub's steps."
+"GitHub will show you **recovery codes**. These get you back in if you lose your phone. Click **Download**, put the file somewhere safe and offline, then click **I have saved my recovery codes**. Don't paste them here."
 Note: GitHub may already require this for new accounts, or ask the learner to do it later. If they say GitHub already set it up, accept that and move on.
 Ask: "Is two-step sign-in on?"
 

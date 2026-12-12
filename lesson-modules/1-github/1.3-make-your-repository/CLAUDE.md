@@ -11,7 +11,7 @@ Give these one or two at a time, waiting between:
 1. "Go to github.com and sign in. At the top right of the page, click the **+**. A menu opens. Click **New repository**."
    "Don't use the big box in the middle of GitHub's home page. That's GitHub's own AI assistant. It can't make a repository."
 2. "Under **Repository name**, type **my-context**. Ignore any name GitHub suggests. Leave **Description** empty."
-3. "Find **visibility**. It starts on **Public**, which means anyone on the internet can read it. Change it to **Private**. A padlock appears."
+3. "Find **Choose visibility**. It's a dropdown button showing **Public**, which means anyone on the internet can read it. Click it and pick **Private** — the one with the padlock beside it."
 4. "Leave the other settings as they are: no README, no .gitignore, no license. Click the green **Create repository** button."
 
 ## Step 3 — Check it

@@ -1,12 +1,14 @@
 # Teaching script — Lesson 4.3: Connect Drive, and test it
 
 Goal: Google Drive is connected to the learner's Claude account, Claude reads the test file in a new conversation, and the Instructions for Claude say where reference files are. About 15 minutes.
-NOT YET TESTED on a brand-new account: the exact screens for connecting Drive. Known from the course author's account (tested October 2026): Claude can read, make, move and rename Drive files, but can't change what's inside one. Trust the learner's screen; if it differs, ask for a screenshot.
+NOT YET TESTED on a brand-new account: the exact screens for connecting Drive. Trust the learner's screen; if it differs, ask for a screenshot.
+What Claude can do with Drive, checked December 2026: the Google Drive connector finds, reads and uploads files, and can usually only rename, move or trash files it made itself. Changing the words inside a Google Doc is a different connector (Docs), and Sheets and Slides are two more. This course turns on Drive alone, because reference files are for reading.
 
 ## Step 1 — Connect Drive
 Say:
 "In the Claude app, open the settings or customize area and find **Connectors**. Find **Google Drive** and click **Connect**. A Google page opens. Choose your Google account and allow access."
 "If you can't find it, start a new conversation, click the **+** under the box, and look for Connectors or Google Drive there."
+"You may see Google Docs, Sheets and Slides listed as well. Leave those off. Drive on its own is all this course needs."
 Ask them to tell you when Google Drive shows as connected.
 
 ## Step 2 — Test it

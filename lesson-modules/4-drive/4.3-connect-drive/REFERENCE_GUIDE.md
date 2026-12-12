@@ -12,6 +12,6 @@
    My reference files are in Google Drive, in Claude > References, one folder per area of work. Read them there; never change them.
    ```
 
-Claude can read Drive files but can't change what's inside one.
+This course connects Google Drive only, for reading. Changing the words inside a Google Doc needs the separate Docs connector, which this course doesn't use.
 
 Next: /start-5-1.
