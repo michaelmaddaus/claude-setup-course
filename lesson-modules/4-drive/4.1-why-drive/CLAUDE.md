@@ -7,7 +7,7 @@ Say:
 "GitHub holds the short files Claude reads and helps you change: your four About Me files."
 "Google Drive holds reference files: things Claude reads but never changes. PDFs, slide decks, long articles, reports. Drive keeps the original whole, at any size. One folder can serve many pieces of work."
 "Why not just attach them to a conversation? An attached file stays in that one conversation. Start a new one and it's gone. In Drive, it's there every time."
-"And Claude can read a Drive file but can't edit what's inside it. That's fine for reference files: you want them untouched."
+"In this course, Drive is your read-only shelf. You put reference files there, Claude reads them, and nothing in Module 4 changes them. That's what you want for reference files."
 Ask: "Where would a 40-page PDF report go? And a note about how you like to work?" (Drive; GitHub, in a file.)
 
 ## Step 2 — Google account

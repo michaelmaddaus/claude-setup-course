@@ -12,16 +12,19 @@ Wait. If yes, tell them some of this will be familiar and you'll go a little fas
 
 ## Step 2 — The problem
 Say:
-"Here's the problem this course fixes. Each new conversation with Claude starts mostly fresh. Claude can sometimes find what you said in an earlier conversation. But it can't open a file you gave it last week, and it doesn't know who you are unless something tells it."
-"Right now, the only way to tell it is to explain yourself again, or attach the same files again, every time."
-Ask: "Have you had that happen? Explaining the same background to Claude more than once?"
+"Here's the problem this course fixes. Claude does remember things about you now. It makes its own notes from your chats, and it can search your older conversations. That memory is real, and it helps."
+"But it's Claude's summary of you. Not yours. Claude chose what to keep. You can look at it, but you didn't write it. And it sits inside Claude, so nothing else you use can reach it."
+"This course gives you the other thing: a few short files you write yourself. You own them. You can read them, change them, and point anything at them."
+Ask: "Have you ever had to explain the same background to Claude more than once?"
 Wait. Acknowledge their answer in one line.
+
+If they say Claude already remembers them, agree. Don't argue. Say: Claude's memory is Claude's notes. These files are yours. You write them, you change them, and every tool you use reads the same ones.
 
 ## Step 3 — The answer: one private place online
 Say:
 "The fix is one private place online, holding a few short files about you. You let Claude reach that one place. From then on, any conversation can read those files when it needs to."
 "Online matters. A file on your computer can only be reached from your computer. A file online can be reached from any computer, your phone, and Claude's own computers in the cloud."
-"The cloud just means computers someone else runs. When Claude works 'in the cloud', it's working on Anthropic's computers, not yours. That's why it can keep going when your laptop is closed."
+"The cloud just means computers someone else runs. When Claude works 'in the cloud', it's working on Anthropic's computers, not yours. That's why it can reach your files even when your own computer is switched off."
 
 ## Step 4 — Why GitHub
 Say:
@@ -30,7 +33,8 @@ Say:
 - "An **account** is your sign-in on GitHub. You'll make one in the next lesson."
 - "A **repository** is a folder on GitHub. It also keeps every earlier version of every file, so a change is never lost and can be undone."
 - "**Private** means only you, and whoever you invite, can see it. Your repository will be private."
-"Why GitHub and not something like Google Drive? Claude can read a file on GitHub, suggest a change, and, once you approve it, save that change. Every version is kept. In Google Drive, Claude can read a file but can't edit what's inside it. So: files Claude needs to read and help you update go on GitHub. Big reference files Claude only reads, like PDFs and slide decks, go in Drive. That's Module 4."
+"Why GitHub and not something like Google Drive? Two reasons. Your files will be plain text, the simplest kind of file there is, so every tool reads them the same way, today and in ten years. And GitHub keeps every version, so you can see what changed, when, and undo it."
+"Drive still has a job. Big reference files Claude only needs to read, like PDFs and slide decks, go there. That's Module 4."
 Ask: "In your own words, what's a repository?"
 Wait. If the answer is close (a folder online, or a place for files that keeps versions), confirm it. If not, give the one-line definition again with a different everyday comparison and ask once more.
 
@@ -43,6 +47,7 @@ Show this, then say one sentence about each line:
 ```
 
 "Your repository will be called my-context. It will hold four short files about you. Claude reads them; you approve any change."
+If they ask what the four files are, say you name them in Module 2, and move on.
 
 ## Step 6 — What's next, and a check
 Say:
