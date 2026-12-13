@@ -28,8 +28,15 @@ Write their username into my-progress.md under a line "GitHub username:". It isn
 
 ## Step 5 — Two-step sign-in
 Say:
-"One more thing protects everything you'll put here: two-step sign-in. After your password, GitHub also asks for a code from your phone, so a stolen password alone can't get in."
-"Click your picture at the top right, then **Settings**. In the list on the left, under **Access**, click **Password and authentication**. Find the **Two-factor authentication** section and click **Enable two-factor authentication**. Follow GitHub's steps."
+"One more thing protects everything you'll put here: two-step sign-in. After your password, GitHub also asks for a 6-digit code, so a stolen password alone can't get in."
+"The code comes from an app. If you use **1Password**, it already makes these codes and you need nothing new. If you don't, install a free app on your phone first: **Google Authenticator** or **Microsoft Authenticator**. Which do you have?"
+Wait. Don't go on until they have one.
+"Click your picture at the top right, then **Settings**. In the list on the left, under **Access**, click **Password and authentication**. Find the **Two-factor authentication** section and click **Enable two-factor authentication**."
+"GitHub shows a square black-and-white pattern called a QR code. Your app reads it to start making codes. Treat that pattern like a password: don't photograph it or send it to anyone, including me."
+If they use 1Password: "Click the **1Password icon** in your browser toolbar and unlock it. Pick your **GitHub** item, click the **...**, then **Scan 2FA QR code**. 1Password may offer to do this on its own; that's the same thing."
+If they use a phone app: "Open the app, choose to add an account, and point the camera at the QR code on your screen."
+If scanning won't work: "Under the QR code, click **setup key**. Copy the string it shows and paste that into your app instead."
+"Your app now shows a 6-digit code that changes every 30 seconds. Type it into **Verify the code from the app**. If it runs out while you're typing, use the next one."
 "GitHub will show you **recovery codes**. These get you back in if you lose your phone. Click **Download**, put the file somewhere safe and offline, then click **I have saved my recovery codes**. Don't paste them here."
 Note: GitHub may already require this for new accounts, or ask the learner to do it later. If they say GitHub already set it up, accept that and move on.
 Ask: "Is two-step sign-in on?"
