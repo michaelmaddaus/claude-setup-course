@@ -13,15 +13,18 @@ No coding. No terminal. About 2 to 3 hours in all, in sittings of 20 to 30 minut
 ## How to start
 
 1. Install the Claude desktop app and sign in. (Lesson 0.1 below shows how.)
-2. Open the app and click the **Code** tab.
-3. Start a new session in a new, empty folder. Name the folder `claude-setup`.
-4. Paste this line and press Enter:
+2. Make a new, empty folder named `claude-setup`, wherever you keep your files.
+   - **Mac:** open Finder, go to the place you want it, then **File** → **New Folder**. Type `claude-setup` and press Enter.
+   - **Windows:** open File Explorer, go to the place you want it, right-click an empty space, choose **New** → **Folder**. Type `claude-setup` and press Enter.
+3. Open the Claude app and click the **Code** tab in the sidebar.
+4. In the row under the box where you type, click the folder button and choose **Open folder…**. Pick the `claude-setup` folder you just made. (If it asks you to choose an environment first, pick the **Local** one.)
+5. Paste this line into the box and press Enter:
 
    ```
    Fetch https://raw.githubusercontent.com/michaelmaddaus/claude-setup-course/main/INSTALL.md and follow it to start the course.
    ```
 
-5. When Claude says it's done, type `/reload-skills` and press Enter. Then type `/start-1-1`.
+6. When Claude says it's done, type `/reload-skills` and press Enter. Then type `/start-1-1`.
 
 ## The lessons
 
