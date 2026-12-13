@@ -10,8 +10,6 @@
 
 **The file rules to include:** a new conversation doesn't start with your repository; add it when a task needs a file; say so if you can't reach it; show any change and wait for OK before saving.
 
-**Before pasting:** make sure the word "Anthropic" isn't in it. On at least one account, everything after that word was lost on save.
-
 **Where:** your name at bottom left → **Settings** → **Account** → **Instructions for Claude** → paste → **Save**.
 
 **Check:** new conversation → "Quote the last line of my instructions."

@@ -24,8 +24,7 @@ Say: "Last step: add one line to your Instructions for Claude, so Claude knows w
 ```
 My reference files are in Google Drive, in Claude > References, one folder per area of work. Read them there; never change them.
 ```
-"Open Settings, add the line at the end of your note, and click **Save**. Then check the new line doesn't contain the word 'Anthropic'."
-Remind them why, in one sentence: it's the same trap as Lesson 3.1, where on at least one account everything after that word was lost on save, with no warning.
+"Open Settings, add the line at the end of your note, and click **Save**."
 Also add the line to my-files/instructions-for-claude.md so the backup matches.
 
 ## Wrap-up

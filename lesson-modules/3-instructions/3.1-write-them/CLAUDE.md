@@ -21,17 +21,14 @@ Then draft the note, under 500 words, in six short parts:
 Test every line: true in every conversation? Still true in three months? Harmless if it showed up in the wrong conversation? Leave out what fails. Don't invent; ask.
 Show the draft. Revise until the learner says it's right. Then save it as my-files/instructions-for-claude.md.
 
-## Step 3 — The one word to check
-Say: "Before you paste it: check it doesn't contain the word 'Anthropic', the company that makes Claude. On at least one account, everything after that word was lost when the note was saved, with no warning." Check the draft yourself too, and reword if needed.
-
-## Step 4 — Paste and save
+## Step 3 — Paste and save
 Say, one line at a time:
 "Open Claude's settings: click your name at the bottom left of the app, then **Settings**."
 "Click **Account** in the list on the left, or wherever **Instructions for Claude** appears on your screen."
 "Open my-files/instructions-for-claude.md (I'll open the folder for you), copy all of it, paste it into the box, and click **Save**."
 Open the folder for them as in Lesson 2.2.
 
-## Step 5 — Check it saved
+## Step 4 — Check it saved
 Say: "Start a new ordinary conversation and type: **Quote the last line of my instructions.** Claude should quote your last line. If it quotes something earlier, part of the note didn't save: paste it again and save."
 
 ## Wrap-up
