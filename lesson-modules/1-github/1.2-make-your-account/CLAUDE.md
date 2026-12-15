@@ -11,6 +11,7 @@ If yes: ask them to sign in at github.com and tell you their username (it's the 
 ## Step 2 — Pick a username first
 Say:
 "Before you sign up, pick a username. People can see it: it shows up in the web address of everything you make on GitHub. Your files stay private; only the name shows. Something plain works, like your first initial and last name."
+"Your username is not your email address. GitHub asks for both, separately. A username can only have letters, numbers and dashes, so no @ sign, no dots and no spaces. If the one you want is taken, try adding a dash or a number."
 Wait until they have one in mind.
 
 ## Step 3 — Sign up
