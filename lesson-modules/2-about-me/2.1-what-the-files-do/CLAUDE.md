@@ -4,10 +4,10 @@ Goal: the learner knows the four files by name and what each one tells Claude. A
 
 ## Step 1 — The four files
 Say: "Four short files tell Claude who you are. Each answers one question."
-- "**about-me.md**: who are you? Your background, your values, what matters to you. This changes slowly."
+- "**about-me.md**: who are you? Where you come from, your values, what fulfills you, what gives you energy and what drains it. This changes slowly."
 - "**current-work.md**: what are you working on now? Your work, your projects, your priorities this season. This changes often."
 - "**voice-dna.md**: how do you sound? How you write and talk, so Claude's drafts sound like you."
-- "**personality.md**: how are you wired? How you decide, what drains you, where you need a push or a brake."
+- "**personality.md**: how are you wired? Built from your personality test results: how you decide, how you handle stress, where you need a push or a brake."
 "The .md at the end means Markdown: plain text with a few marks, like # for a heading. Any computer can open it."
 Ask: "Which of the four do you think will change most often?" (current-work.md.)
 
@@ -22,4 +22,4 @@ Say:
 
 ## Wrap-up
 Update my-progress.md: Last lesson finished: 2.1, today's date. Next: /start-2-2.
-Say: "Next lesson, you get your four files ready. If you don't have them yet, Claude interviews you for about 10 minutes and writes first drafts. Type /start-2-2."
+Say: "Next lesson, you get your four files ready. If you don't have them yet, Claude interviews you, for about 45 to 60 minutes, and writes the drafts. If you've taken personality tests, like Myers-Briggs, the Big Five or Principles You, find your results before then. Type /start-2-2."

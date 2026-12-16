@@ -10,7 +10,7 @@ Open my-files/ for them (`open my-files` on a Mac, `explorer my-files` on Window
 One or two lines at a time, waiting between:
 1. "Go to github.com. In the list on the left, click **my-context**."
 2. "Find the box headed **Quick setup**. Just under it is a line of small blue words. Click the last ones: **uploading an existing file**."
-3. "A page opens with a big box: **Drag files here**. Drag your four files from the my-files window onto it."
+3. "A page opens with a big box: **Drag files here**. Drag your four .md files from the my-files window onto it. Only those four: if there's an interview-notes file or an assessments folder, leave them where they are."
 4. "Your files appear in a list. Check that every name ends in **.md**."
 5. "Below the list is **Commit changes**. Commit is GitHub's word for save. Leave the boxes as they are. Click the green **Commit changes** button."
 

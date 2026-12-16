@@ -37,7 +37,7 @@ No coding. No terminal. About 2 to 3 hours in all, in sittings of 20 to 30 minut
 | | 1.3 Make your private repository | `/start-1-3` |
 | | 1.4 Let Claude reach it | `/start-1-4` |
 | 2 About Me files | 2.1 What the four files do | `/start-2-1` |
-| | 2.2 Get your files ready (or a 10-minute starter interview) | `/start-2-2` |
+| | 2.2 Get your files ready (or an interview, about 45 to 60 minutes) | `/start-2-2` |
 | | 2.3 Put them in | `/start-2-3` |
 | | 2.4 Test that Claude reads you | `/start-2-4` |
 | | 2.5 Changing them safely | `/start-2-5` |
