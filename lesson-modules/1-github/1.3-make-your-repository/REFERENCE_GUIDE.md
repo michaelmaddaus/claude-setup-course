@@ -5,7 +5,7 @@
 1. On github.com, click the **+** at the top right → **New repository**. (Not the AI box in the middle of the page.)
 2. Name: **my-context**. Description: empty.
 3. **Choose visibility**: click the dropdown showing **Public** and pick **Private** (the padlock one).
-4. Leave README, .gitignore and license off. Click **Create repository**.
+4. Leave README, .gitignore and license off (the repository must stay empty for Lesson 2.3). Click **Create repository**.
 5. Check the grey label next to the name says **Private**.
 
 **The rule:** GitHub keeps every version forever. Put in only your own four files. Nothing about other people they wouldn't want stored.
